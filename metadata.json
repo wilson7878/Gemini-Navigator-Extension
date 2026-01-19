@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Navigator Extension",
+  "description": "A floating table of contents for long Gemini chat sessions, allowing quick navigation to user prompts.",
+  "requestFramePermissions": []
+}
